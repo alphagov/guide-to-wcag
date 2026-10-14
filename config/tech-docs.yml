@@ -9,7 +9,7 @@ service_link: /index.html
 # Links to show on right-hand-side of header
 header_links:
   All success criteria: /all.html
-  Testing guide: /testing/index.html
+  How to test: /testing/index.html
   Checklist: /checklist.html
   Community: /community.html
 footer_links:
