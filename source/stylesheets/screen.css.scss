@@ -16,3 +16,8 @@ $govuk-font-family: "HelveticaNeue", "Helvetica Neue", "Arial", "Helvetica",
     border-top: 1px solid govuk-colour("dark-grey");
   }
 }
+
+// Keep adjacent bullet links separated below the tablet breakpoint.
+.technical-documentation > ul > li:has(> a):has(+ li > a) {
+  margin-bottom: govuk-spacing(1);
+}
